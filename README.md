@@ -40,8 +40,6 @@ I practise networking, firewalls, traffic analysis and security monitoring throu
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sami393&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sami393&theme=tokyo-night&hide_border=true" alt="Contribution graph">
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/sami393/sami393/output/snake.svg" alt="Snake eating my contributions">
