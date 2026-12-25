@@ -54,3 +54,6 @@ I practise networking, firewalls, traffic analysis and security monitoring throu
 </p>
 
 <p align="center">✨ <i>Learning one packet at a time.</i> ✨</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,100:1f6feb&height=120&section=footer" alt="Footer wave">
+</p>
