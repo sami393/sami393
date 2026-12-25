@@ -2,7 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,100:1f6feb&height=180&section=header&text=Muhammad%20SamiUllah%20Khan&fontSize=38&fontColor=ffffff" alt="Muhammad SamiUllah Khan">
 </p>
 
-<h3 align="center">🛡️ Cybersecurity Intern • Aspiring SOC Analyst</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=Cybersecurity+Intern;Aspiring+SOC+Analyst;Network+Security+%7C+Traffic+Analysis" alt="Cybersecurity Intern, Aspiring SOC Analyst">
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/www.linkedin.com/in/muhammad-sami-ullah-khan-4453b8351"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+</p>
 <p align="center">📍 Mardan, Pakistan &nbsp;•&nbsp; 🎓 BS Computer Science (Software)</p>
 
 ---
