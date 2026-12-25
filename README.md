@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/muhammad-sami-ullah-khan-4453b8351/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 <p align="center">
-  <a href="mailto:samijr1905@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=samijr1905@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge" alt="Email"></a>
 </p>
 <p align="center">📍 Mardan, Pakistan &nbsp;•&nbsp; 🎓 BS Computer Science (Software)</p>
 
